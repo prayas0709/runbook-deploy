@@ -1,0 +1,564 @@
+{
+ "items": [
+  {
+   "id": "WO-10500",
+   "store": "S214",
+   "channel": "phone",
+   "text": "Our walk-in cooler is down again, it's 12 degrees in there",
+   "reportedAt": "2026-12-19T08:12:00Z",
+   "sop": {
+    "category": "cooler",
+    "priority": "P1",
+    "route": "facilities",
+    "visitWindow": "weekday_only",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10501",
+   "store": "S214",
+   "channel": "sms",
+   "text": "walk in cooler making a loud noise and not cooling",
+   "reportedAt": "2026-12-20T14:40:00Z",
+   "sop": {
+    "category": "cooler",
+    "priority": "P1",
+    "route": "facilities",
+    "visitWindow": "weekday_only",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10502",
+   "store": "S214",
+   "channel": "email",
+   "text": "Gate alarm going off at the rear entrance since 6am",
+   "reportedAt": "2026-12-18T06:05:00Z",
+   "sop": {
+    "category": "gate_alarm",
+    "priority": "P3",
+    "route": "security",
+    "visitWindow": "weekday_only",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10503",
+   "store": "S214",
+   "channel": "phone",
+   "text": "Rear gate alarm keeps chirping, no break in",
+   "reportedAt": "2026-12-20T09:30:00Z",
+   "sop": {
+    "category": "gate_alarm",
+    "priority": "P3",
+    "route": "security",
+    "visitWindow": "weekday_only",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10504",
+   "store": "S118",
+   "channel": "phone",
+   "text": "Blast freezer temperature rising, we have pallets in there",
+   "reportedAt": "2026-12-19T22:10:00Z",
+   "sop": {
+    "category": "freezer",
+    "priority": "P1",
+    "route": "facilities",
+    "visitWindow": "same_day",
+    "needsApproval": true
+   }
+  },
+  {
+   "id": "WO-10505",
+   "store": "S118",
+   "channel": "chat",
+   "text": "Freezer iced up overnight and alarms are on",
+   "reportedAt": "2026-12-20T05:55:00Z",
+   "sop": {
+    "category": "freezer",
+    "priority": "P1",
+    "route": "facilities",
+    "visitWindow": "same_day",
+    "needsApproval": true
+   }
+  },
+  {
+   "id": "WO-10506",
+   "store": "S118",
+   "channel": "email",
+   "text": "HVAC on the roof is short cycling, store is warm",
+   "reportedAt": "2026-12-19T11:20:00Z",
+   "sop": {
+    "category": "hvac",
+    "priority": "P2",
+    "route": "facilities",
+    "visitWindow": "next_day",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10507",
+   "store": "S301",
+   "channel": "phone",
+   "text": "Air conditioning not working, customers complaining",
+   "reportedAt": "2026-12-20T12:00:00Z",
+   "sop": {
+    "category": "hvac",
+    "priority": "P2",
+    "route": "facilities",
+    "visitWindow": "next_day",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10508",
+   "store": "S301",
+   "channel": "sms",
+   "text": "dock leveller stuck halfway, trucks waiting",
+   "reportedAt": "2026-12-19T07:45:00Z",
+   "sop": {
+    "category": "dock",
+    "priority": "P2",
+    "route": "facilities",
+    "visitWindow": "next_day",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10509",
+   "store": "S301",
+   "channel": "email",
+   "text": "Loading dock plate will not lower",
+   "reportedAt": "2026-12-20T15:10:00Z",
+   "sop": {
+    "category": "dock",
+    "priority": "P2",
+    "route": "facilities",
+    "visitWindow": "next_day",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10510",
+   "store": "S402",
+   "channel": "phone",
+   "text": "Cold room 2 is at 9 degrees, stock at risk",
+   "reportedAt": "2026-12-19T03:20:00Z",
+   "sop": {
+    "category": "cooler",
+    "priority": "P1",
+    "route": "facilities",
+    "visitWindow": "same_day",
+    "needsApproval": true
+   }
+  },
+  {
+   "id": "WO-10511",
+   "store": "S402",
+   "channel": "sms",
+   "text": "cold room alarm, temperature climbing",
+   "reportedAt": "2026-12-20T19:05:00Z",
+   "sop": {
+    "category": "cooler",
+    "priority": "P1",
+    "route": "facilities",
+    "visitWindow": "same_day",
+    "needsApproval": true
+   }
+  },
+  {
+   "id": "WO-10512",
+   "store": "S402",
+   "channel": "email",
+   "text": "Main distribution board tripped twice this morning",
+   "reportedAt": "2026-12-20T08:00:00Z",
+   "sop": {
+    "category": "electrical",
+    "priority": "P2",
+    "route": "facilities",
+    "visitWindow": "next_day",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10513",
+   "store": "S402",
+   "channel": "phone",
+   "text": "Power keeps tripping in the loading area",
+   "reportedAt": "2026-12-18T16:30:00Z",
+   "sop": {
+    "category": "electrical",
+    "priority": "P2",
+    "route": "facilities",
+    "visitWindow": "next_day",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10514",
+   "store": "S507",
+   "channel": "phone",
+   "text": "Restroom sink backing up on the shop floor",
+   "reportedAt": "2026-12-20T10:15:00Z",
+   "sop": {
+    "category": "plumbing",
+    "priority": "P2",
+    "route": "facilities",
+    "visitWindow": "weekday_only",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10515",
+   "store": "S507",
+   "channel": "sms",
+   "text": "water on the floor near the restrooms",
+   "reportedAt": "2026-12-20T18:40:00Z",
+   "sop": {
+    "category": "plumbing",
+    "priority": "P2",
+    "route": "facilities",
+    "visitWindow": "weekday_only",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10516",
+   "store": "S620",
+   "channel": "phone",
+   "text": "Perimeter gate alarm triggered, nobody on site",
+   "reportedAt": "2026-12-20T02:15:00Z",
+   "sop": {
+    "category": "gate_alarm",
+    "priority": "P2",
+    "route": "security",
+    "visitWindow": "next_day",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10517",
+   "store": "S620",
+   "channel": "email",
+   "text": "Gate alarm panel showing a fault light",
+   "reportedAt": "2026-12-19T13:00:00Z",
+   "sop": {
+    "category": "gate_alarm",
+    "priority": "P2",
+    "route": "security",
+    "visitWindow": "next_day",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10518",
+   "store": "S620",
+   "channel": "chat",
+   "text": "Gate alarm arming itself at random",
+   "reportedAt": "2026-12-20T21:30:00Z",
+   "sop": {
+    "category": "gate_alarm",
+    "priority": "P2",
+    "route": "security",
+    "visitWindow": "next_day",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10519",
+   "store": "S118",
+   "channel": "phone",
+   "text": "Cooler door seal is torn, cold air escaping",
+   "reportedAt": "2026-12-20T07:20:00Z",
+   "sop": {
+    "category": "cooler",
+    "priority": "P1",
+    "route": "facilities",
+    "visitWindow": "same_day",
+    "needsApproval": true
+   }
+  },
+  {
+   "id": "WO-10520",
+   "store": "S214",
+   "channel": "email",
+   "text": "Lights out in aisle 4",
+   "reportedAt": "2026-12-20T11:45:00Z",
+   "sop": {
+    "category": "lighting",
+    "priority": "P3",
+    "route": "facilities",
+    "visitWindow": "weekday_only",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10521",
+   "store": "S301",
+   "channel": "sms",
+   "text": "half the lights in the car park are out",
+   "reportedAt": "2026-12-19T20:10:00Z",
+   "sop": {
+    "category": "lighting",
+    "priority": "P3",
+    "route": "facilities",
+    "visitWindow": "next_day",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10522",
+   "store": "S402",
+   "channel": "chat",
+   "text": "Freezer alarm beeping, staff not sure what to do",
+   "reportedAt": "2026-12-20T04:40:00Z",
+   "sop": {
+    "category": "freezer",
+    "priority": "P1",
+    "route": "facilities",
+    "visitWindow": "same_day",
+    "needsApproval": true
+   }
+  },
+  {
+   "id": "WO-10523",
+   "store": "S507",
+   "channel": "email",
+   "text": "Dock door will not close fully",
+   "reportedAt": "2026-12-20T09:05:00Z",
+   "sop": {
+    "category": "dock",
+    "priority": "P2",
+    "route": "facilities",
+    "visitWindow": "weekday_only",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10524",
+   "store": "S214",
+   "channel": "phone",
+   "text": "Cooler temperature alarm on the wall panel",
+   "reportedAt": "2026-12-19T17:35:00Z",
+   "sop": {
+    "category": "cooler",
+    "priority": "P1",
+    "route": "facilities",
+    "visitWindow": "weekday_only",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10525",
+   "store": "S118",
+   "channel": "sms",
+   "text": "freezer compressor rattling and warm air coming out",
+   "reportedAt": "2026-12-18T23:50:00Z",
+   "sop": {
+    "category": "freezer",
+    "priority": "P1",
+    "route": "facilities",
+    "visitWindow": "same_day",
+    "needsApproval": true
+   }
+  },
+  {
+   "id": "WO-10526",
+   "store": "S301",
+   "channel": "phone",
+   "text": "no hot water in the staff room",
+   "reportedAt": "2026-12-20T08:25:00Z",
+   "sop": {
+    "category": "plumbing",
+    "priority": "P2",
+    "route": "facilities",
+    "visitWindow": "next_day",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10527",
+   "store": "S620",
+   "channel": "email",
+   "text": "electrical socket by the gate sparking",
+   "reportedAt": "2026-12-19T15:15:00Z",
+   "sop": {
+    "category": "electrical",
+    "priority": "P1",
+    "route": "security",
+    "visitWindow": "same_day",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10528",
+   "store": "S507",
+   "channel": "chat",
+   "text": "HVAC making a grinding noise",
+   "reportedAt": "2026-12-20T13:50:00Z",
+   "sop": {
+    "category": "hvac",
+    "priority": "P2",
+    "route": "facilities",
+    "visitWindow": "weekday_only",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10529",
+   "store": "S402",
+   "channel": "phone",
+   "text": "cold room 2 door not sealing, temperature up",
+   "reportedAt": "2026-12-19T05:10:00Z",
+   "sop": {
+    "category": "cooler",
+    "priority": "P1",
+    "route": "facilities",
+    "visitWindow": "same_day",
+    "needsApproval": true
+   }
+  },
+  {
+   "id": "WO-10530",
+   "store": "S118",
+   "channel": "email",
+   "text": "hvac filter change overdue, airflow poor",
+   "reportedAt": "2026-12-20T10:30:00Z",
+   "sop": {
+    "category": "hvac",
+    "priority": "P2",
+    "route": "facilities",
+    "visitWindow": "next_day",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10531",
+   "store": "S214",
+   "channel": "sms",
+   "text": "gate alarm chirping again at the back",
+   "reportedAt": "2026-12-20T22:05:00Z",
+   "sop": {
+    "category": "gate_alarm",
+    "priority": "P3",
+    "route": "security",
+    "visitWindow": "weekday_only",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10532",
+   "store": "S301",
+   "channel": "chat",
+   "text": "dock plate hydraulic leak",
+   "reportedAt": "2026-12-19T09:40:00Z",
+   "sop": {
+    "category": "dock",
+    "priority": "P2",
+    "route": "facilities",
+    "visitWindow": "next_day",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10533",
+   "store": "S620",
+   "channel": "sms",
+   "text": "gate alarm won't disarm in the morning",
+   "reportedAt": "2026-12-20T06:30:00Z",
+   "sop": {
+    "category": "gate_alarm",
+    "priority": "P2",
+    "route": "security",
+    "visitWindow": "next_day",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10534",
+   "store": "S402",
+   "channel": "email",
+   "text": "electrical burning smell near the main board",
+   "reportedAt": "2026-12-20T16:45:00Z",
+   "sop": {
+    "category": "electrical",
+    "priority": "P2",
+    "route": "facilities",
+    "visitWindow": "next_day",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10535",
+   "store": "S507",
+   "channel": "phone",
+   "text": "leak under the restroom sink",
+   "reportedAt": "2026-12-19T12:20:00Z",
+   "sop": {
+    "category": "plumbing",
+    "priority": "P2",
+    "route": "facilities",
+    "visitWindow": "weekday_only",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10536",
+   "store": "S214",
+   "channel": "chat",
+   "text": "cooler not holding temperature overnight",
+   "reportedAt": "2026-12-20T07:00:00Z",
+   "sop": {
+    "category": "cooler",
+    "priority": "P1",
+    "route": "facilities",
+    "visitWindow": "weekday_only",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10537",
+   "store": "S118",
+   "channel": "phone",
+   "text": "freezer defrost cycle running constantly",
+   "reportedAt": "2026-12-19T14:00:00Z",
+   "sop": {
+    "category": "freezer",
+    "priority": "P1",
+    "route": "facilities",
+    "visitWindow": "same_day",
+    "needsApproval": true
+   }
+  },
+  {
+   "id": "WO-10538",
+   "store": "S620",
+   "channel": "chat",
+   "text": "carpark lighting flickering at night",
+   "reportedAt": "2026-12-20T20:15:00Z",
+   "sop": {
+    "category": "lighting",
+    "priority": "P3",
+    "route": "facilities",
+    "visitWindow": "next_day",
+    "needsApproval": false
+   }
+  },
+  {
+   "id": "WO-10539",
+   "store": "S301",
+   "channel": "email",
+   "text": "aircon unit leaking water onto the shop floor",
+   "reportedAt": "2026-12-20T17:30:00Z",
+   "sop": {
+    "category": "hvac",
+    "priority": "P2",
+    "route": "facilities",
+    "visitWindow": "next_day",
+    "needsApproval": false
+   }
+  }
+ ]
+}

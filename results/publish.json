@@ -1,0 +1,40 @@
+{
+ "published_at": "2026-12-23T13:40:44.999Z",
+ "version": 2,
+ "gate": {
+  "items": 20,
+  "decision_match": 20,
+  "decision_pct": 100,
+  "autonomous_correct": 11,
+  "autonomous_correct_pct": 55,
+  "autonomous_wrong": 0,
+  "escalated_correctly": 9,
+  "failed": 0,
+  "needs_clarification": 6,
+  "retries": 0,
+  "tool_calls": 99,
+  "duplicate_side_effects": 0,
+  "approval_gated": 3,
+  "autonomous_rate_where_allowed": 64.7
+ },
+ "changelog": [
+  {
+   "version": 1,
+   "at": "2026-12-14T09:00:00Z",
+   "summary": "First playbook, written from the customer SOP alone: priority by asset type, next available slot by priority.",
+   "correctionIds": []
+  },
+  {
+   "version": 2,
+   "at": "2026-12-23T13:40:44.997Z",
+   "summary": "5 corrections from the operations team applied: C-101, C-102, C-103, C-104, C-105.",
+   "correctionIds": [
+    "C-101",
+    "C-102",
+    "C-103",
+    "C-104",
+    "C-105"
+   ]
+  }
+ ]
+}

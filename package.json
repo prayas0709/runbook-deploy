@@ -1,0 +1,28 @@
+{
+  "name": "runbook-deploy",
+  "version": "1.0.0",
+  "description": "A deployment harness for operational agents: playbooks, corrections, a regression gate, and an honest autonomous-completion eval",
+  "scripts": {
+    "build": "tsc -p tsconfig.engine.json",
+    "eval": "npm run build && node dist/cli.js eval",
+    "patch": "npm run build && node dist/cli.js patch",
+    "run": "npm run build && node dist/cli.js run",
+    "trace": "node dist/cli.js trace",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "demo": "next build && rm -rf docs && cp -r out docs",
+    "world": "node scripts/gen-world.mjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "next": "^15.5.31",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "5.9"
+  },
+  "type": "commonjs"
+}

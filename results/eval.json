@@ -1,0 +1,237 @@
+{
+ "run_at": "2026-12-23T13:40:44.980Z",
+ "node": "v22.23.5",
+ "config": {
+  "retries": 3,
+  "backoffMs": 0,
+  "toolTimeoutMs": 5000,
+  "faultProfile": "realistic",
+  "seed": 20261223,
+  "approvalThresholdPriority": "P1",
+  "budgetPerRun": 40
+ },
+ "fault_profile": "realistic",
+ "seed": 20261223,
+ "playbook_v1": {
+  "dev": {
+   "items": 20,
+   "decision_match": 6,
+   "decision_pct": 30,
+   "autonomous_correct": 4,
+   "autonomous_correct_pct": 20,
+   "autonomous_wrong": 10,
+   "escalated_correctly": 2,
+   "failed": 0,
+   "needs_clarification": 6,
+   "retries": 28,
+   "tool_calls": 130,
+   "duplicate_side_effects": 0,
+   "approval_gated": 0,
+   "autonomous_rate_where_allowed": 20
+  },
+  "held_out": {
+   "items": 20,
+   "decision_match": 7,
+   "decision_pct": 35,
+   "autonomous_correct": 5,
+   "autonomous_correct_pct": 25,
+   "autonomous_wrong": 9,
+   "escalated_correctly": 2,
+   "failed": 0,
+   "needs_clarification": 6,
+   "retries": 28,
+   "tool_calls": 130,
+   "duplicate_side_effects": 0,
+   "approval_gated": 0,
+   "autonomous_rate_where_allowed": 25
+  }
+ },
+ "playbook_v2": {
+  "dev": {
+   "items": 20,
+   "decision_match": 20,
+   "decision_pct": 100,
+   "autonomous_correct": 11,
+   "autonomous_correct_pct": 55,
+   "autonomous_wrong": 0,
+   "escalated_correctly": 9,
+   "failed": 0,
+   "needs_clarification": 6,
+   "retries": 28,
+   "tool_calls": 127,
+   "duplicate_side_effects": 0,
+   "approval_gated": 3,
+   "autonomous_rate_where_allowed": 64.7
+  },
+  "held_out": {
+   "items": 20,
+   "decision_match": 20,
+   "decision_pct": 100,
+   "autonomous_correct": 12,
+   "autonomous_correct_pct": 60,
+   "autonomous_wrong": 0,
+   "escalated_correctly": 8,
+   "failed": 0,
+   "needs_clarification": 6,
+   "retries": 28,
+   "tool_calls": 128,
+   "duplicate_side_effects": 0,
+   "approval_gated": 2,
+   "autonomous_rate_where_allowed": 66.7
+  }
+ },
+ "regression_suite": {
+  "items": 20,
+  "passed": 20,
+  "gate_passed": true
+ },
+ "corrections": [
+  {
+   "id": "C-101",
+   "author": "Maya Ortiz",
+   "role": "Supervisor, facilities operations",
+   "note": "Gate alarms go to the security contract, not facilities. Facilities has no access to the alarm panel and the vendor will reject the job.",
+   "items": [
+    "WO-10502",
+    "WO-10503"
+   ]
+  },
+  {
+   "id": "C-102",
+   "author": "Dana Cole",
+   "role": "Coordinator",
+   "note": "No weekend visits for Store 214 or Westline. The store has no weekend manager on site, so a Saturday booking gets turned away at the door and we pay a callout.",
+   "items": [
+    "WO-10500",
+    "WO-10515"
+   ]
+  },
+  {
+   "id": "C-103",
+   "author": "Maya Ortiz",
+   "role": "Supervisor, facilities operations",
+   "note": "Anything P1 on a premium contract writes to the ERP behind supervisor approval. Those customers are billed for the callout and we have had two disputed invoices this quarter.",
+   "items": [
+    "WO-10504",
+    "WO-10510"
+   ]
+  },
+  {
+   "id": "C-104",
+   "author": "Priya Shah",
+   "role": "IT, integrations",
+   "note": "Electrical faults at the airport site are a security contract job and they are P1: that board feeds the perimeter gate. The SOP priority table predates the site being added to the security contract.",
+   "items": [
+    "WO-10527"
+   ]
+  },
+  {
+   "id": "C-105",
+   "author": "Priya Shah",
+   "role": "IT, integrations",
+   "note": "On the security contract a gate alarm is P2, not P3. The contract carries a response-time commitment on alarm panels and the SOP priority table only covers facilities sites.",
+   "items": [
+    "WO-10516",
+    "WO-10518"
+   ]
+  }
+ ],
+ "held_out_failures_v1": [
+  {
+   "id": "WO-10520",
+   "text": "Lights out in aisle 4",
+   "mismatches": [
+    "window next_day != weekday_only"
+   ]
+  },
+  {
+   "id": "WO-10522",
+   "text": "Freezer alarm beeping, staff not sure what to do",
+   "mismatches": [
+    "approval false != true"
+   ]
+  },
+  {
+   "id": "WO-10523",
+   "text": "Dock door will not close fully",
+   "mismatches": [
+    "window next_day != weekday_only"
+   ]
+  },
+  {
+   "id": "WO-10524",
+   "text": "Cooler temperature alarm on the wall panel",
+   "mismatches": [
+    "window same_day != weekday_only"
+   ]
+  },
+  {
+   "id": "WO-10525",
+   "text": "freezer compressor rattling and warm air coming out",
+   "mismatches": [
+    "approval false != true"
+   ]
+  },
+  {
+   "id": "WO-10527",
+   "text": "electrical socket by the gate sparking",
+   "mismatches": [
+    "priority P2 != P1",
+    "route facilities != security",
+    "window next_day != same_day"
+   ]
+  },
+  {
+   "id": "WO-10528",
+   "text": "HVAC making a grinding noise",
+   "mismatches": [
+    "window next_day != weekday_only"
+   ]
+  },
+  {
+   "id": "WO-10529",
+   "text": "cold room 2 door not sealing, temperature up",
+   "mismatches": [
+    "approval false != true"
+   ]
+  },
+  {
+   "id": "WO-10531",
+   "text": "gate alarm chirping again at the back",
+   "mismatches": [
+    "route facilities != security",
+    "window next_day != weekday_only"
+   ]
+  },
+  {
+   "id": "WO-10533",
+   "text": "gate alarm won't disarm in the morning",
+   "mismatches": [
+    "priority P3 != P2",
+    "route facilities != security"
+   ]
+  },
+  {
+   "id": "WO-10535",
+   "text": "leak under the restroom sink",
+   "mismatches": [
+    "window next_day != weekday_only"
+   ]
+  },
+  {
+   "id": "WO-10536",
+   "text": "cooler not holding temperature overnight",
+   "mismatches": [
+    "window same_day != weekday_only"
+   ]
+  },
+  {
+   "id": "WO-10537",
+   "text": "freezer defrost cycle running constantly",
+   "mismatches": [
+    "approval false != true"
+   ]
+  }
+ ],
+ "held_out_failures_v2": []
+}

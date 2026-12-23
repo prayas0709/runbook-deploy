@@ -1,0 +1,137 @@
+{
+ "assets": [
+  {
+   "store": "S214",
+   "id": "S214-COOL-1",
+   "kind": "cooler",
+   "label": "Walk-in cooler 1",
+   "perishable": true
+  },
+  {
+   "store": "S214",
+   "id": "S214-GATE-1",
+   "kind": "gate_alarm",
+   "label": "Rear gate alarm",
+   "perishable": false
+  },
+  {
+   "store": "S118",
+   "id": "S118-FREEZE-1",
+   "kind": "freezer",
+   "label": "Blast freezer",
+   "perishable": true
+  },
+  {
+   "store": "S118",
+   "id": "S118-HVAC-1",
+   "kind": "hvac",
+   "label": "Rooftop HVAC 1",
+   "perishable": false
+  },
+  {
+   "store": "S402",
+   "id": "S402-COOL-2",
+   "kind": "cooler",
+   "label": "Cold room 2",
+   "perishable": true
+  },
+  {
+   "store": "S402",
+   "id": "S402-ELEC-1",
+   "kind": "electrical",
+   "label": "Main distribution board",
+   "perishable": false
+  },
+  {
+   "store": "S620",
+   "id": "S620-GATE-1",
+   "kind": "gate_alarm",
+   "label": "Perimeter gate alarm",
+   "perishable": false
+  },
+  {
+   "store": "S214",
+   "id": "S214-LIGHTING-1",
+   "kind": "lighting",
+   "label": "Lighting circuit 1",
+   "perishable": false
+  },
+  {
+   "store": "S118",
+   "id": "S118-COOLER-1",
+   "kind": "cooler",
+   "label": "Walk-in cooler 1",
+   "perishable": true
+  },
+  {
+   "store": "S301",
+   "id": "S301-HVAC-1",
+   "kind": "hvac",
+   "label": "Rooftop HVAC 1",
+   "perishable": false
+  },
+  {
+   "store": "S301",
+   "id": "S301-DOCK-1",
+   "kind": "dock",
+   "label": "Dock leveller 1",
+   "perishable": false
+  },
+  {
+   "store": "S301",
+   "id": "S301-LIGHTING-1",
+   "kind": "lighting",
+   "label": "Lighting circuit 1",
+   "perishable": false
+  },
+  {
+   "store": "S301",
+   "id": "S301-PLUMBING-1",
+   "kind": "plumbing",
+   "label": "Plumbing riser 1",
+   "perishable": false
+  },
+  {
+   "store": "S402",
+   "id": "S402-FREEZER-1",
+   "kind": "freezer",
+   "label": "Freezer 1",
+   "perishable": true
+  },
+  {
+   "store": "S507",
+   "id": "S507-PLUMBING-1",
+   "kind": "plumbing",
+   "label": "Plumbing riser 1",
+   "perishable": false
+  },
+  {
+   "store": "S507",
+   "id": "S507-DOCK-1",
+   "kind": "dock",
+   "label": "Dock leveller 1",
+   "perishable": false
+  },
+  {
+   "store": "S507",
+   "id": "S507-HVAC-1",
+   "kind": "hvac",
+   "label": "Rooftop HVAC 1",
+   "perishable": false
+  },
+  {
+   "store": "S620",
+   "id": "S620-ELECTRICAL-1",
+   "kind": "electrical",
+   "label": "Distribution board 1",
+   "perishable": false
+  },
+  {
+   "store": "S620",
+   "id": "S620-LIGHTING-1",
+   "kind": "lighting",
+   "label": "Lighting circuit 1",
+   "perishable": false
+  }
+ ]
+}

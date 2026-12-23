@@ -1,0 +1,88 @@
+{
+ "techs": [
+  {
+   "id": "T-01",
+   "name": "J. Ramirez",
+   "skills": [
+    "cooler",
+    "freezer",
+    "hvac"
+   ],
+   "zone": "north",
+   "nextSlot": "same_day"
+  },
+  {
+   "id": "T-02",
+   "name": "A. Okafor",
+   "skills": [
+    "cooler",
+    "freezer",
+    "electrical"
+   ],
+   "zone": "north",
+   "nextSlot": "next_day"
+  },
+  {
+   "id": "T-03",
+   "name": "M. Chen",
+   "skills": [
+    "hvac",
+    "plumbing"
+   ],
+   "zone": "east",
+   "nextSlot": "same_day"
+  },
+  {
+   "id": "T-04",
+   "name": "P. Singh",
+   "skills": [
+    "electrical",
+    "gate_alarm"
+   ],
+   "zone": "south",
+   "nextSlot": "same_day"
+  },
+  {
+   "id": "T-05",
+   "name": "L. Duarte",
+   "skills": [
+    "gate_alarm",
+    "electrical",
+    "lighting"
+   ],
+   "zone": "south",
+   "nextSlot": "next_day"
+  },
+  {
+   "id": "T-06",
+   "name": "R. Novak",
+   "skills": [
+    "plumbing",
+    "dock"
+   ],
+   "zone": "west",
+   "nextSlot": "same_day"
+  },
+  {
+   "id": "T-07",
+   "name": "K. Adeyemi",
+   "skills": [
+    "cooler",
+    "freezer"
+   ],
+   "zone": "west",
+   "nextSlot": "weekday_only"
+  },
+  {
+   "id": "T-08",
+   "name": "S. Haddad",
+   "skills": [
+    "hvac",
+    "dock",
+    "lighting"
+   ],
+   "zone": "north",
+   "nextSlot": "same_day"
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+[
+ {
+  "id": "C-101",
+  "author": "Maya Ortiz",
+  "role": "Supervisor, facilities operations",
+  "at": "2026-12-21T14:10:00Z",
+  "workItemIds": [
+   "WO-10502",
+   "WO-10503"
+  ],
+  "note": "Gate alarms go to the security contract, not facilities. Facilities has no access to the alarm panel and the vendor will reject the job.",
+  "addRules": [
+   {
+    "id": "route-gate-security",
+    "when": {
+     "category": "gate_alarm"
+    },
+    "set": {
+     "route": "security"
+    },
+    "source": "correction C-101"
+   }
+  ]
+ },
+ {
+  "id": "C-102",
+  "author": "Dana Cole",
+  "role": "Coordinator",
+  "at": "2026-12-21T14:26:00Z",
+  "workItemIds": [
+   "WO-10500",
+   "WO-10515"
+  ],
+  "note": "No weekend visits for Store 214 or Westline. The store has no weekend manager on site, so a Saturday booking gets turned away at the door and we pay a callout.",
+  "addRules": [
+   {
+    "id": "window-no-weekend-stores",
+    "when": {
+     "weekendVisits": false
+    },
+    "set": {
+     "visitWindow": "weekday_only"
+    },
+    "source": "correction C-102"
+   }
+  ]
+ },
+ {
+  "id": "C-103",
+  "author": "Maya Ortiz",
+  "role": "Supervisor, facilities operations",
+  "at": "2026-12-21T15:02:00Z",
+  "workItemIds": [
+   "WO-10504",
+   "WO-10510"
+  ],
+  "note": "Anything P1 on a premium contract writes to the ERP behind supervisor approval. Those customers are billed for the callout and we have had two disputed invoices this quarter.",
+  "addRules": [
+   {
+    "id": "approval-premium-p1",
+    "when": {
+     "contract": "premium",
+     "priority": "P1"
+    },
+    "set": {
+     "needsApproval": true
+    },
+    "source": "correction C-103"
+   }
+  ]
+ },
+ {
+  "id": "C-104",
+  "author": "Priya Shah",
+  "role": "IT, integrations",
+  "at": "2026-12-21T15:40:00Z",
+  "workItemIds": [
+   "WO-10527"
+  ],
+  "note": "Electrical faults at the airport site are a security contract job and they are P1: that board feeds the perimeter gate. The SOP priority table predates the site being added to the security contract.",
+  "addRules": [
+   {
+    "id": "pri-electrical-security",
+    "when": {
+     "contract": "security",
+     "category": "electrical"
+    },
+    "set": {
+     "priority": "P1",
+     "route": "security"
+    },
+    "source": "correction C-104"
+   }
+  ]
+ },
+ {
+  "id": "C-105",
+  "author": "Priya Shah",
+  "role": "IT, integrations",
+  "at": "2026-12-21T15:52:00Z",
+  "workItemIds": [
+   "WO-10516",
+   "WO-10518"
+  ],
+  "note": "On the security contract a gate alarm is P2, not P3. The contract carries a response-time commitment on alarm panels and the SOP priority table only covers facilities sites.",
+  "addRules": [
+   {
+    "id": "pri-gate-security",
+    "when": {
+     "contract": "security",
+     "category": "gate_alarm"
+    },
+    "set": {
+     "priority": "P2"
+    },
+    "source": "correction C-105"
+   }
+  ]
+ }
+]

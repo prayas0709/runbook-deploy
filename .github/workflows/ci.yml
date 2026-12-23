@@ -1,0 +1,29 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Build the runtime
+        run: npm run build
+      - name: Unit and integration tests
+        run: npm test
+      - name: Score the playbook on the queue
+        run: node dist/cli.js eval
+      - name: Apply corrections and enforce the publish gate
+        run: node dist/cli.js patch
+      - name: Record demo traces
+        run: node scripts/record-traces.mjs
+      - name: The demo page must build
+        run: npm run demo

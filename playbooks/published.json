@@ -1,0 +1,190 @@
+{
+ "version": 2,
+ "publishedAt": "2026-12-23T13:40:44.999Z",
+ "changelog": [
+  {
+   "version": 1,
+   "at": "2026-12-14T09:00:00Z",
+   "summary": "First playbook, written from the customer SOP alone: priority by asset type, next available slot by priority.",
+   "correctionIds": []
+  },
+  {
+   "version": 2,
+   "at": "2026-12-23T13:40:44.997Z",
+   "summary": "5 corrections from the operations team applied: C-101, C-102, C-103, C-104, C-105.",
+   "correctionIds": [
+    "C-101",
+    "C-102",
+    "C-103",
+    "C-104",
+    "C-105"
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "id": "pri-cooler",
+   "when": {
+    "category": "cooler"
+   },
+   "set": {
+    "priority": "P1"
+   },
+   "source": "SOP 4.2 temperature-critical assets"
+  },
+  {
+   "id": "pri-freezer",
+   "when": {
+    "category": "freezer"
+   },
+   "set": {
+    "priority": "P1"
+   },
+   "source": "SOP 4.2 temperature-critical assets"
+  },
+  {
+   "id": "pri-hvac",
+   "when": {
+    "category": "hvac"
+   },
+   "set": {
+    "priority": "P2"
+   },
+   "source": "SOP 4.3 comfort and air quality"
+  },
+  {
+   "id": "pri-plumbing",
+   "when": {
+    "category": "plumbing"
+   },
+   "set": {
+    "priority": "P2"
+   },
+   "source": "SOP 4.3"
+  },
+  {
+   "id": "pri-electrical",
+   "when": {
+    "category": "electrical"
+   },
+   "set": {
+    "priority": "P2"
+   },
+   "source": "SOP 4.3"
+  },
+  {
+   "id": "pri-dock",
+   "when": {
+    "category": "dock"
+   },
+   "set": {
+    "priority": "P2"
+   },
+   "source": "SOP 4.3"
+  },
+  {
+   "id": "pri-lighting",
+   "when": {
+    "category": "lighting"
+   },
+   "set": {
+    "priority": "P3"
+   },
+   "source": "SOP 4.4 cosmetic and lighting"
+  },
+  {
+   "id": "pri-gate",
+   "when": {
+    "category": "gate_alarm"
+   },
+   "set": {
+    "priority": "P3"
+   },
+   "source": "SOP 4.4"
+  },
+  {
+   "id": "win-p1",
+   "when": {
+    "priority": "P1"
+   },
+   "set": {
+    "visitWindow": "same_day"
+   },
+   "source": "SOP 5.1 P1 same day"
+  },
+  {
+   "id": "win-p2",
+   "when": {
+    "priority": "P2"
+   },
+   "set": {
+    "visitWindow": "next_day"
+   },
+   "source": "SOP 5.2 P2 next day"
+  },
+  {
+   "id": "win-p3",
+   "when": {
+    "priority": "P3"
+   },
+   "set": {
+    "visitWindow": "next_day"
+   },
+   "source": "SOP 5.3 P3 next slot"
+  },
+  {
+   "id": "route-gate-security",
+   "when": {
+    "category": "gate_alarm"
+   },
+   "set": {
+    "route": "security"
+   },
+   "source": "correction C-101"
+  },
+  {
+   "id": "window-no-weekend-stores",
+   "when": {
+    "weekendVisits": false
+   },
+   "set": {
+    "visitWindow": "weekday_only"
+   },
+   "source": "correction C-102"
+  },
+  {
+   "id": "approval-premium-p1",
+   "when": {
+    "contract": "premium",
+    "priority": "P1"
+   },
+   "set": {
+    "needsApproval": true
+   },
+   "source": "correction C-103"
+  },
+  {
+   "id": "pri-electrical-security",
+   "when": {
+    "contract": "security",
+    "category": "electrical"
+   },
+   "set": {
+    "priority": "P1",
+    "route": "security"
+   },
+   "source": "correction C-104"
+  },
+  {
+   "id": "pri-gate-security",
+   "when": {
+    "contract": "security",
+    "category": "gate_alarm"
+   },
+   "set": {
+    "priority": "P2"
+   },
+   "source": "correction C-105"
+  }
+ ]
+}

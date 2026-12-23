@@ -1,0 +1,82 @@
+{
+ "stores": [
+  {
+   "id": "S214",
+   "name": "Northfield Market",
+   "region": "north",
+   "contract": "facilities",
+   "weekendVisits": false,
+   "perishableStock": true,
+   "sla": {
+    "P1": 4,
+    "P2": 24,
+    "P3": 72
+   }
+  },
+  {
+   "id": "S118",
+   "name": "Riverside Grocers",
+   "region": "north",
+   "contract": "premium",
+   "weekendVisits": true,
+   "perishableStock": true,
+   "sla": {
+    "P1": 2,
+    "P2": 12,
+    "P3": 48
+   }
+  },
+  {
+   "id": "S301",
+   "name": "Eastgate Plaza",
+   "region": "east",
+   "contract": "facilities",
+   "weekendVisits": true,
+   "perishableStock": false,
+   "sla": {
+    "P1": 4,
+    "P2": 24,
+    "P3": 72
+   }
+  },
+  {
+   "id": "S402",
+   "name": "Harbour Point DC",
+   "region": "south",
+   "contract": "premium",
+   "weekendVisits": true,
+   "perishableStock": true,
+   "sla": {
+    "P1": 2,
+    "P2": 12,
+    "P3": 48
+   }
+  },
+  {
+   "id": "S507",
+   "name": "Westline Retail Park",
+   "region": "west",
+   "contract": "facilities",
+   "weekendVisits": false,
+   "perishableStock": false,
+   "sla": {
+    "P1": 4,
+    "P2": 24,
+    "P3": 72
+   }
+  },
+  {
+   "id": "S620",
+   "name": "Airport Distribution",
+   "region": "south",
+   "contract": "security",
+   "weekendVisits": true,
+   "perishableStock": false,
+   "sla": {
+    "P1": 3,
+    "P2": 12,
+    "P3": 72
+   }
+  }
+ ]
+}
