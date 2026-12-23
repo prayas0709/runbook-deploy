@@ -95,7 +95,7 @@ Config surface, all in one object (`src/world.ts` `loadConfig`, overridable from
 ```bash
 npm run eval -- --faults hostile --seed 4242   # fault profile: none | realistic | hostile
 ```
-`retries`, `backoffMs`, `toolBudget`, `approvalThresholdPriority` and `seed` are all fields on that object.
+`retries`, `backoffMs`, `budgetPerRun`, `toolTimeoutMs`, `approvalThresholdPriority` and `seed` are all fields on that object.
 
 ## Limits
 

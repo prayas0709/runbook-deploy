@@ -1,5 +1,5 @@
 {
- "recorded_at": "2026-12-23T13:40:45.036Z",
+ "recorded_at": "2026-12-23T13:42:41.271Z",
  "traces": [
   {
    "label": "Clean autonomous run",
@@ -11,7 +11,7 @@
    "toolCalls": 6,
    "retries": 0,
    "duplicatesBlocked": 0,
-   "durationMs": 4,
+   "durationMs": 2,
    "pendingApproval": null,
    "v1": {
     "category": "cooler",
@@ -46,8 +46,8 @@
    "sopDiffV2": [],
    "steps": [
     {
-     "ts": "2026-12-23T13:40:45.030Z",
-     "runId": "b6b6cdd9-0b3c-47a9-b37f-780ec3c482b0",
+     "ts": "2026-12-23T13:42:41.265Z",
+     "runId": "303c958a-cbd7-4612-9bfc-f763abb0048d",
      "woId": "WO-10500",
      "step": "lookup_store",
      "tool": "erp.lookupStore",
@@ -56,8 +56,8 @@
      "ms": 0
     },
     {
-     "ts": "2026-12-23T13:40:45.033Z",
-     "runId": "b6b6cdd9-0b3c-47a9-b37f-780ec3c482b0",
+     "ts": "2026-12-23T13:42:41.265Z",
+     "runId": "303c958a-cbd7-4612-9bfc-f763abb0048d",
      "woId": "WO-10500",
      "step": "find_asset",
      "tool": "erp.findAsset",
@@ -66,8 +66,8 @@
      "ms": 0
     },
     {
-     "ts": "2026-12-23T13:40:45.033Z",
-     "runId": "b6b6cdd9-0b3c-47a9-b37f-780ec3c482b0",
+     "ts": "2026-12-23T13:42:41.267Z",
+     "runId": "303c958a-cbd7-4612-9bfc-f763abb0048d",
      "woId": "WO-10500",
      "step": "find_technician",
      "tool": "scheduling.findTechnician",
@@ -76,18 +76,18 @@
      "ms": 0
     },
     {
-     "ts": "2026-12-23T13:40:45.034Z",
-     "runId": "b6b6cdd9-0b3c-47a9-b37f-780ec3c482b0",
+     "ts": "2026-12-23T13:42:41.267Z",
+     "runId": "303c958a-cbd7-4612-9bfc-f763abb0048d",
      "woId": "WO-10500",
      "step": "book_visit",
      "tool": "erp.bookVisit",
      "attempt": 1,
      "status": "ok",
-     "ms": 1
+     "ms": 0
     },
     {
-     "ts": "2026-12-23T13:40:45.034Z",
-     "runId": "b6b6cdd9-0b3c-47a9-b37f-780ec3c482b0",
+     "ts": "2026-12-23T13:42:41.267Z",
+     "runId": "303c958a-cbd7-4612-9bfc-f763abb0048d",
      "woId": "WO-10500",
      "step": "notify_store",
      "tool": "messaging.notifyStore",
@@ -96,8 +96,8 @@
      "ms": 0
     },
     {
-     "ts": "2026-12-23T13:40:45.034Z",
-     "runId": "b6b6cdd9-0b3c-47a9-b37f-780ec3c482b0",
+     "ts": "2026-12-23T13:42:41.267Z",
+     "runId": "303c958a-cbd7-4612-9bfc-f763abb0048d",
      "woId": "WO-10500",
      "step": "write_erp",
      "tool": "erp.write",
@@ -117,7 +117,7 @@
    "toolCalls": 5,
    "retries": 0,
    "duplicatesBlocked": 0,
-   "durationMs": 0,
+   "durationMs": 1,
    "pendingApproval": {
     "action": "write work order WO-10504 to ERP as P1 facilities",
     "reason": "P1 on a premium contract requires supervisor approval"
@@ -155,8 +155,8 @@
    "sopDiffV2": [],
    "steps": [
     {
-     "ts": "2026-12-23T13:40:45.035Z",
-     "runId": "24c4bc6c-4e75-48b9-a0d4-dbfbee0a1b65",
+     "ts": "2026-12-23T13:42:41.268Z",
+     "runId": "a90ff3a6-6d62-41c5-804a-043c489205c1",
      "woId": "WO-10504",
      "step": "lookup_store",
      "tool": "erp.lookupStore",
@@ -165,8 +165,8 @@
      "ms": 0
     },
     {
-     "ts": "2026-12-23T13:40:45.035Z",
-     "runId": "24c4bc6c-4e75-48b9-a0d4-dbfbee0a1b65",
+     "ts": "2026-12-23T13:42:41.268Z",
+     "runId": "a90ff3a6-6d62-41c5-804a-043c489205c1",
      "woId": "WO-10504",
      "step": "find_asset",
      "tool": "erp.findAsset",
@@ -175,8 +175,8 @@
      "ms": 0
     },
     {
-     "ts": "2026-12-23T13:40:45.035Z",
-     "runId": "24c4bc6c-4e75-48b9-a0d4-dbfbee0a1b65",
+     "ts": "2026-12-23T13:42:41.269Z",
+     "runId": "a90ff3a6-6d62-41c5-804a-043c489205c1",
      "woId": "WO-10504",
      "step": "find_technician",
      "tool": "scheduling.findTechnician",
@@ -185,8 +185,8 @@
      "ms": 0
     },
     {
-     "ts": "2026-12-23T13:40:45.035Z",
-     "runId": "24c4bc6c-4e75-48b9-a0d4-dbfbee0a1b65",
+     "ts": "2026-12-23T13:42:41.269Z",
+     "runId": "a90ff3a6-6d62-41c5-804a-043c489205c1",
      "woId": "WO-10504",
      "step": "book_visit",
      "tool": "erp.bookVisit",
@@ -195,8 +195,8 @@
      "ms": 0
     },
     {
-     "ts": "2026-12-23T13:40:45.035Z",
-     "runId": "24c4bc6c-4e75-48b9-a0d4-dbfbee0a1b65",
+     "ts": "2026-12-23T13:42:41.269Z",
+     "runId": "a90ff3a6-6d62-41c5-804a-043c489205c1",
      "woId": "WO-10504",
      "step": "notify_store",
      "tool": "messaging.notifyStore",
@@ -205,8 +205,8 @@
      "ms": 0
     },
     {
-     "ts": "2026-12-23T13:40:45.035Z",
-     "runId": "24c4bc6c-4e75-48b9-a0d4-dbfbee0a1b65",
+     "ts": "2026-12-23T13:42:41.269Z",
+     "runId": "a90ff3a6-6d62-41c5-804a-043c489205c1",
      "woId": "WO-10504",
      "step": "write_erp",
      "tool": "erp.write",
@@ -227,7 +227,7 @@
    "toolCalls": 8,
    "retries": 2,
    "duplicatesBlocked": 0,
-   "durationMs": 0,
+   "durationMs": 2,
    "pendingApproval": null,
    "v1": {
     "category": "cooler",
@@ -262,8 +262,8 @@
    "sopDiffV2": [],
    "steps": [
     {
-     "ts": "2026-12-23T13:40:45.036Z",
-     "runId": "719cbba4-3b7c-4c66-bd53-265ac8aa2d62",
+     "ts": "2026-12-23T13:42:41.269Z",
+     "runId": "b2349f92-7da5-4c20-b8ba-7a0ce9a49321",
      "woId": "WO-10500",
      "step": "lookup_store",
      "tool": "erp.lookupStore",
@@ -272,8 +272,8 @@
      "ms": 0
     },
     {
-     "ts": "2026-12-23T13:40:45.036Z",
-     "runId": "719cbba4-3b7c-4c66-bd53-265ac8aa2d62",
+     "ts": "2026-12-23T13:42:41.269Z",
+     "runId": "b2349f92-7da5-4c20-b8ba-7a0ce9a49321",
      "woId": "WO-10500",
      "step": "find_asset",
      "tool": "erp.findAsset",
@@ -282,8 +282,8 @@
      "ms": 0
     },
     {
-     "ts": "2026-12-23T13:40:45.036Z",
-     "runId": "719cbba4-3b7c-4c66-bd53-265ac8aa2d62",
+     "ts": "2026-12-23T13:42:41.270Z",
+     "runId": "b2349f92-7da5-4c20-b8ba-7a0ce9a49321",
      "woId": "WO-10500",
      "step": "find_technician",
      "tool": "scheduling.findTechnician",
@@ -292,8 +292,8 @@
      "ms": 0
     },
     {
-     "ts": "2026-12-23T13:40:45.036Z",
-     "runId": "719cbba4-3b7c-4c66-bd53-265ac8aa2d62",
+     "ts": "2026-12-23T13:42:41.270Z",
+     "runId": "b2349f92-7da5-4c20-b8ba-7a0ce9a49321",
      "woId": "WO-10500",
      "step": "book_visit",
      "tool": "erp.bookVisit",
@@ -303,8 +303,8 @@
      "ms": 0
     },
     {
-     "ts": "2026-12-23T13:40:45.036Z",
-     "runId": "719cbba4-3b7c-4c66-bd53-265ac8aa2d62",
+     "ts": "2026-12-23T13:42:41.270Z",
+     "runId": "b2349f92-7da5-4c20-b8ba-7a0ce9a49321",
      "woId": "WO-10500",
      "step": "book_visit",
      "tool": "erp.bookVisit",
@@ -314,8 +314,8 @@
      "ms": 0
     },
     {
-     "ts": "2026-12-23T13:40:45.036Z",
-     "runId": "719cbba4-3b7c-4c66-bd53-265ac8aa2d62",
+     "ts": "2026-12-23T13:42:41.270Z",
+     "runId": "b2349f92-7da5-4c20-b8ba-7a0ce9a49321",
      "woId": "WO-10500",
      "step": "book_visit",
      "tool": "erp.bookVisit",
@@ -324,8 +324,8 @@
      "ms": 0
     },
     {
-     "ts": "2026-12-23T13:40:45.036Z",
-     "runId": "719cbba4-3b7c-4c66-bd53-265ac8aa2d62",
+     "ts": "2026-12-23T13:42:41.270Z",
+     "runId": "b2349f92-7da5-4c20-b8ba-7a0ce9a49321",
      "woId": "WO-10500",
      "step": "notify_store",
      "tool": "messaging.notifyStore",
@@ -334,8 +334,8 @@
      "ms": 0
     },
     {
-     "ts": "2026-12-23T13:40:45.036Z",
-     "runId": "719cbba4-3b7c-4c66-bd53-265ac8aa2d62",
+     "ts": "2026-12-23T13:42:41.270Z",
+     "runId": "b2349f92-7da5-4c20-b8ba-7a0ce9a49321",
      "woId": "WO-10500",
      "step": "write_erp",
      "tool": "erp.write",

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "publishedAt": "2026-12-23T13:40:44.999Z",
+ "publishedAt": "2026-12-23T13:42:41.229Z",
  "changelog": [
   {
    "version": 1,
@@ -10,7 +10,7 @@
   },
   {
    "version": 2,
-   "at": "2026-12-23T13:40:44.997Z",
+   "at": "2026-12-23T13:42:41.227Z",
    "summary": "5 corrections from the operations team applied: C-101, C-102, C-103, C-104, C-105.",
    "correctionIds": [
     "C-101",
